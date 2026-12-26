@@ -1,0 +1,39 @@
+check,method,what,value,lo,hi
+2,eg,trained with trained,0.652550,0.632820,0.672281
+2,eg,trained with random,0.215639,0.182950,0.248327
+2,eg,trained with shuffled,0.378585,0.348993,0.408176
+2,eg,margin to random,0.436912,0.418030,0.455793
+2,eg,margin to shuffled,0.273966,0.259444,0.288487
+2,eg,trained with input,0.226932,0.155690,0.298173
+3,eg,signed agreement,0.719676,0.700236,0.739116
+2,occ,trained with trained,0.617769,0.595132,0.640406
+2,occ,trained with random,0.306359,0.275349,0.337368
+2,occ,trained with shuffled,0.442418,0.419923,0.464913
+2,occ,margin to random,0.311410,0.292425,0.330395
+2,occ,margin to shuffled,0.175351,0.162701,0.188002
+2,occ,trained with input,0.351414,0.315043,0.387784
+3,occ,signed agreement,0.630060,0.610381,0.649739
+2,hrc,trained with trained,0.578855,0.541109,0.616602
+2,hrc,trained with random,0.017744,-0.009446,0.044935
+2,hrc,trained with shuffled,0.267328,0.235723,0.298932
+2,hrc,margin to random,0.561111,0.517718,0.604504
+2,hrc,margin to shuffled,0.311528,0.267255,0.355801
+3,hrc,signed agreement,0.649411,0.607059,0.691763
+4,eg,marked,0.967792,0.799048,1.136536
+4,eg,amplitude,0.712817,0.609976,0.815658
+4,eg,random,0.564806,0.468108,0.661503
+4,eg,marked minus random,0.402986,0.309205,0.496767
+4,eg,marked minus amplitude,0.254975,0.168985,0.340965
+4,occ,marked,1.171652,0.960003,1.383302
+4,occ,amplitude,0.712817,0.609976,0.815658
+4,occ,random,0.554136,0.463773,0.644499
+4,occ,marked minus random,0.617516,0.492606,0.742426
+4,occ,marked minus amplitude,0.458835,0.312708,0.604963
+4,hrc,marked,0.765183,0.605819,0.924548
+4,hrc,amplitude,0.647476,0.551293,0.743658
+4,hrc,random,0.520732,0.446640,0.594825
+4,hrc,marked minus random,0.244451,0.156952,0.331951
+4,hrc,marked minus amplitude,0.117708,0.046624,0.188791
+5,eg,"share of window 1, trained",0.007132,0.005533,0.008731
+5,eg,"share of window 1, random",0.002636,0.002126,0.003146
+5,eg,"share of window 1, shuffled",0.007895,0.006058,0.009731

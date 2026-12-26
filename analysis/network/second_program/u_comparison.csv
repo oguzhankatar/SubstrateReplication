@@ -1,0 +1,20 @@
+item,quantity,numbers compared,largest difference,limit,within
+N1 centred,value,9,3.6620330418069e-07,0.0001,True
+N1 centred,interval ends,9,4.7266250730038095e-07,0.0001,True
+N1 centred - uncentred,value,9,4.686698886003163e-07,0.0001,True
+N1 centred - uncentred,interval ends,9,4.496566026000043e-07,0.0001,True
+"N1 uncentred, 132 films",value,36,4.905317931014341e-07,0.0001,True
+"N1 uncentred, 132 films",interval ends,36,4.918620685190334e-07,0.0001,True
+"N1 uncentred, same cells",value,39,4.6037891460182223e-07,0.0001,True
+"N1 uncentred, same cells",interval ends,39,4.827658586989414e-07,0.0001,True
+N2,bound,36,1.9561223676e-06,0.0001,True
+N2,changed films,111,0.0,0.0,True
+N2,films not certified,108,0.0,0.0,True
+N3,value,12,4.787624531821244e-07,0.0001,True
+N3,interval ends,12,4.840144852136241e-07,0.0001,True
+N4 norep,coverage,10,0.0013432916666668016,0.01,True
+N4 norep,"interval ends, k <= 32",8,0.006076811909148994,0.02,True
+N6 retrain,coverage,15,0.001441374999999967,0.01,True
+N6 retrain,"interval ends, k <= 32",12,0.004308151569213159,0.02,True
+N6 (a),"SD between trainings, standard errors",36,4.96743940425759e-09,0.0001,True
+N4 expected,"film share 0.39, normal values",10,0.005668000000002227,0.01,True

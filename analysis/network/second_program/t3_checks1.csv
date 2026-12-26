@@ -1,0 +1,4 @@
+method,targets,passed,passed_cells,exact,exact_cells,random_exact,random_accepted,right_channel,right_channel_w2to6,limit
+eg,20,18,18,15,15,1.0,2.9000000000000004,17.0,17.0,15
+occ,20,17,17,14,14,1.0,2.9000000000000004,18.0,17.0,15
+hrc,16,13,13,13,13,4.0,,,,12

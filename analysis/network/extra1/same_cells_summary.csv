@@ -1,0 +1,94 @@
+form,split,model,score,value,lo,hi
+"uncentred, same cells",a,boosting,R2_train,0.337637,0.186739,0.488535
+"uncentred, same cells",a,boosting,R2_test,0.335308,0.180365,0.490250
+"uncentred, same cells",a,boosting,R2_day,0.274510,0.137191,0.411828
+"uncentred, same cells",a,boosting,share_day,0.036269,0.011780,0.060758
+"uncentred, same cells",a,network,R2_train,0.375207,0.156278,0.594136
+"uncentred, same cells",a,network,R2_test,0.372995,0.151045,0.594944
+"uncentred, same cells",a,network,R2_day,0.336734,0.164537,0.508932
+"uncentred, same cells",a,network,share_day,0.066137,-0.000406,0.132680
+"uncentred, same cells",a,ridge,R2_train,0.226192,0.058319,0.394065
+"uncentred, same cells",a,ridge,R2_test,0.223470,0.051203,0.395737
+"uncentred, same cells",a,ridge,R2_day,0.181742,0.038737,0.324748
+"uncentred, same cells",a,ridge,share_day,0.069512,0.034179,0.104845
+"uncentred, same cells",b,boosting,R2_train,0.290775,0.128038,0.453511
+"uncentred, same cells",b,boosting,R2_test,0.285543,0.117463,0.453624
+"uncentred, same cells",b,boosting,R2_day,0.224931,0.072510,0.377353
+"uncentred, same cells",b,boosting,share_day,0.042165,0.010587,0.073742
+"uncentred, same cells",b,network,R2_train,0.323911,0.102128,0.545693
+"uncentred, same cells",b,network,R2_test,0.318893,0.093376,0.544411
+"uncentred, same cells",b,network,R2_day,0.276985,0.099476,0.454494
+"uncentred, same cells",b,network,share_day,0.062652,-0.003336,0.128639
+"uncentred, same cells",b,ridge,R2_train,0.203620,0.017468,0.389773
+"uncentred, same cells",b,ridge,R2_test,0.197728,0.006799,0.388658
+"uncentred, same cells",b,ridge,R2_day,0.153195,-0.014065,0.320454
+"uncentred, same cells",b,ridge,share_day,0.067957,0.028886,0.107027
+"uncentred, same cells",c,boosting,R2_train,0.080879,-0.108867,0.270625
+"uncentred, same cells",c,boosting,R2_test,0.057772,-0.129872,0.245416
+"uncentred, same cells",c,boosting,R2_day,0.161423,0.039350,0.283496
+"uncentred, same cells",c,boosting,share_day,0.213960,0.085799,0.342120
+"uncentred, same cells",c,network,R2_train,0.059187,-0.273732,0.392106
+"uncentred, same cells",c,network,R2_test,0.035535,-0.299922,0.370992
+"uncentred, same cells",c,network,R2_day,0.185473,0.028193,0.342754
+"uncentred, same cells",c,network,share_day,0.254412,0.047444,0.461381
+"uncentred, same cells",c,ridge,R2_train,0.056816,-0.225201,0.338834
+"uncentred, same cells",c,ridge,R2_test,0.033104,-0.249686,0.315894
+"uncentred, same cells",c,ridge,R2_day,0.169257,0.029391,0.309123
+"uncentred, same cells",c,ridge,share_day,0.241026,0.095070,0.386982
+"uncentred, 132 films",a,boosting,R2_train,0.345271,0.204537,0.486005
+"uncentred, 132 films",a,boosting,R2_test,0.343326,0.198510,0.488143
+"uncentred, 132 films",a,boosting,R2_day,0.285325,0.156728,0.413922
+"uncentred, 132 films",a,boosting,share_day,0.040846,0.017076,0.064617
+"uncentred, 132 films",a,network,R2_train,0.383731,0.178990,0.588472
+"uncentred, 132 films",a,network,R2_test,0.381907,0.174302,0.589511
+"uncentred, 132 films",a,network,R2_day,0.345703,0.184030,0.507377
+"uncentred, 132 films",a,network,share_day,0.067339,0.005279,0.129400
+"uncentred, 132 films",a,ridge,R2_train,0.230406,0.075517,0.385296
+"uncentred, 132 films",a,ridge,R2_test,0.228123,0.068866,0.387380
+"uncentred, 132 films",a,ridge,R2_day,0.189427,0.054459,0.324396
+"uncentred, 132 films",a,ridge,share_day,0.074418,0.039066,0.109769
+"uncentred, 132 films",b,boosting,R2_train,0.294326,0.146382,0.442270
+"uncentred, 132 films",b,boosting,R2_test,0.289651,0.136553,0.442748
+"uncentred, 132 films",b,boosting,R2_day,0.230236,0.091779,0.368692
+"uncentred, 132 films",b,boosting,share_day,0.044939,0.017120,0.072757
+"uncentred, 132 films",b,network,R2_train,0.324810,0.121884,0.527737
+"uncentred, 132 films",b,network,R2_test,0.320311,0.114007,0.526616
+"uncentred, 132 films",b,network,R2_day,0.278256,0.120753,0.435759
+"uncentred, 132 films",b,network,share_day,0.064371,0.001215,0.127526
+"uncentred, 132 films",b,ridge,R2_train,0.209612,0.046634,0.372589
+"uncentred, 132 films",b,ridge,R2_test,0.204374,0.036455,0.372294
+"uncentred, 132 films",b,ridge,R2_day,0.164884,0.019610,0.310158
+"uncentred, 132 films",b,ridge,share_day,0.074893,0.038126,0.111659
+"uncentred, 132 films",c,boosting,R2_train,0.117676,-0.063372,0.298725
+"uncentred, 132 films",c,boosting,R2_test,0.097392,-0.082805,0.277589
+"uncentred, 132 films",c,boosting,R2_day,0.177128,0.061629,0.292626
+"uncentred, 132 films",c,boosting,share_day,0.196489,0.067980,0.324997
+"uncentred, 132 films",c,network,R2_train,0.081396,-0.237429,0.400222
+"uncentred, 132 films",c,network,R2_test,0.060285,-0.261480,0.382050
+"uncentred, 132 films",c,network,R2_day,0.194508,0.052362,0.336654
+"uncentred, 132 films",c,network,share_day,0.244567,0.040202,0.448933
+"uncentred, 132 films",c,ridge,R2_train,0.062064,-0.201763,0.325890
+"uncentred, 132 films",c,ridge,R2_test,0.040497,-0.224523,0.305517
+"uncentred, 132 films",c,ridge,R2_day,0.172694,0.039249,0.306140
+"uncentred, 132 films",c,ridge,share_day,0.239850,0.089980,0.389720
+centred,a,boosting,R2_day,0.294055,0.164543,0.423567
+centred,a,network,R2_day,0.368091,0.192663,0.543520
+centred,a,ridge,R2_day,0.242992,0.125016,0.360969
+centred,b,boosting,R2_day,0.231192,0.114630,0.347754
+centred,b,network,R2_day,0.276194,0.133456,0.418932
+centred,b,ridge,R2_day,0.226526,0.114135,0.338917
+centred,c,boosting,R2_day,0.159879,0.049935,0.269823
+centred,c,network,R2_day,0.188146,0.063282,0.313011
+centred,c,ridge,R2_day,0.187591,0.063266,0.311916
+centred - uncentred,a,network,R2_day,0.031357,-0.005614,0.068328
+centred - uncentred,a,ridge,R2_day,0.061250,0.016320,0.106179
+centred - uncentred,a,boosting,R2_day,0.019546,-0.009777,0.048869
+"uncentred, same cells",a,network - ridge,R2_train,0.149015,0.046671,0.251359
+centred - uncentred,b,network,R2_day,-0.000791,-0.067928,0.066345
+centred - uncentred,b,ridge,R2_day,0.073331,-0.004256,0.150919
+centred - uncentred,b,boosting,R2_day,0.006261,-0.045720,0.058241
+"uncentred, same cells",b,network - ridge,R2_train,0.120290,0.031678,0.208903
+centred - uncentred,c,network,R2_day,0.002673,-0.095598,0.100944
+centred - uncentred,c,ridge,R2_day,0.018334,-0.031997,0.068665
+centred - uncentred,c,boosting,R2_day,-0.001544,-0.048748,0.045660
+"uncentred, same cells",c,network - ridge,R2_train,0.002370,-0.125441,0.130182

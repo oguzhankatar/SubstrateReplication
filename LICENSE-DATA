@@ -1,0 +1,22 @@
+SubstrateReplication data license
+
+Copyright (c) 2026 The SubstrateReplication authors
+
+The stored results of this repository (analysis/results/, the result files in analysis/network/, source_data/csv/,
+source_data/pair.json and the files in calculator/ that are not code), except those of laboratory B, are licensed under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source records. The results were derived from the following records, which are not part of this repository and keep
+their own licenses:
+- Laboratory A, set 2: https://doi.org/10.5281/zenodo.14609789 (CC BY 4.0)
+- Laboratory A, set 1: https://doi.org/10.5281/zenodo.7503391 (CC BY 4.0)
+- Silicon wafer: https://doi.org/10.5281/zenodo.10601293 (CC BY 4.0)
+- Laboratory B: supporting data of https://doi.org/10.1021/acsenergylett.2c00463 (CC BY-NC 4.0)
+
+Files with values of single cells, films or dies of laboratory A and of the silicon wafer are modified versions of these
+records. For laboratory B, only estimates and summaries of batches are included. They are derived from a
+source under CC BY-NC 4.0. They are not covered by the CC BY 4.0 license above, and the terms of the source apply.
+
+The code of this repository is licensed under the MIT License (LICENSE).

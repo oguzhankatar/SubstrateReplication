@@ -1,0 +1,16 @@
+date,films,cells,changed,primary,selection
+20230502,9,281,1,True,False
+20230510,12,362,3,True,True
+20230516,9,165,5,True,True
+20230524,12,376,4,True,True
+20230531,12,378,4,True,True
+20230607,12,370,4,True,False
+20230613,12,372,8,True,False
+20230627,12,376,4,True,True
+20230704,8,251,0,True,True
+20230717,12,381,0,True,True
+20230808,12,383,0,True,False
+20230816,6,167,0,True,True
+20230822,2,62,0,False,True
+20230829,1,32,0,False,False
+20230905,1,32,0,False,True

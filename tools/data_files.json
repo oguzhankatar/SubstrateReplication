@@ -1,0 +1,47 @@
+[
+ {
+  "path": "data/laboratory_A/data.h5",
+  "kind": "raw",
+  "source": "https://doi.org/10.5281/zenodo.14609789",
+  "license": "CC BY 4.0",
+  "how": "download the file data.h5 of the record (355 MB)",
+  "used_for": "laboratory A, set 2",
+  "sha256": "050bf429ae6145f0201b940a25c6b89c5cb1fcdf961adc310fe3a0037f436f05"
+ },
+ {
+  "path": "data/laboratory_B/nz2c00463_si_004.xlsx",
+  "kind": "raw",
+  "source": "supporting data of https://doi.org/10.1021/acsenergylett.2c00463",
+  "license": "CC BY-NC 4.0",
+  "how": "download the spreadsheet nz2c00463_si_004.xlsx from the page of the article or from figshare (article 19651133)",
+  "used_for": "laboratory B",
+  "sha256": "5659033688c14a20d9ce0d26e09b1b87744baca4da2d8a260f7f26f0a1f1e04a"
+ },
+ {
+  "path": "data/laboratory_A/set1_labels.csv",
+  "kind": "text",
+  "source": "https://doi.org/10.5281/zenodo.7503391",
+  "license": "CC BY 4.0",
+  "how": "made by: python reproduce.py prepare (tools/read_set1.py reads the labels from the record)",
+  "used_for": "laboratory A, set 1",
+  "sha256": "fd7e957b7e1d9d8970c80c8e2928a93b054f2949906e003f17b9a312c7dd9dd1"
+ },
+ {
+  "path": "data/laboratory_A/set2_identity.csv.gz",
+  "kind": "text",
+  "source": "https://doi.org/10.5281/zenodo.14609789",
+  "license": "CC BY 4.0",
+  "how": "made by: python reproduce.py prepare (from data.h5)",
+  "used_for": "laboratory A, set 2",
+  "sha256": "e3786083ea50e3dd173c4f9fca7e7b9620ab2cd512b6def6005ef1c3413d1b46"
+ },
+ {
+  "path": "data/wafer/thresholds.pkl",
+  "kind": "pickle",
+  "source": "https://doi.org/10.5281/zenodo.10601293",
+  "license": "CC BY 4.0",
+  "how": "made by: python reproduce.py prepare (reads the table main-fig-3/panel_c.csv from the record)",
+  "used_for": "silicon wafer",
+  "sha256": "dbd2303af1c77c5a523b3d4002027b625f90f42948fe5b55f24723a7f18a9fda"
+ }
+]

@@ -1,0 +1,37 @@
+what,value,lo,hi
+"trained, per second, window 1",0.009087,0.007736,0.010437
+"shuffled, per second, window 1",0.005578,0.004523,0.006632
+"trained, whole window 1",0.042405,0.036102,0.048707
+"trained, per second, window 2",0.078598,0.059265,0.097931
+"shuffled, per second, window 2",0.052847,0.040237,0.065458
+"trained, whole window 2",1.283771,0.967996,1.599547
+"trained, per second, window 3",0.042652,0.033031,0.052273
+"shuffled, per second, window 3",0.022437,0.018827,0.026048
+"trained, whole window 3",0.796175,0.616586,0.975763
+"trained, per second, window 4",0.012714,0.010977,0.014452
+"shuffled, per second, window 4",0.007635,0.006722,0.008547
+"trained, whole window 4",1.542646,1.331827,1.753465
+"trained, per second, window 5",0.030962,0.026469,0.035455
+"shuffled, per second, window 5",0.015419,0.012708,0.018130
+"trained, whole window 5",0.866930,0.741120,0.992740
+"trained, per second, window 6",0.028847,0.022714,0.034980
+"shuffled, per second, window 6",0.012876,0.010853,0.014898
+"trained, whole window 6",1.413505,1.112975,1.714035
+"shuffled, per second, window 2 - 3",0.030410,0.019015,0.041805
+"trained, whole window 2 - 3",0.487597,0.223853,0.751340
+"shuffled, per second, window 2 - 4",0.045213,0.032916,0.057509
+"trained, whole window 2 - 4",-0.258874,-0.528939,0.011190
+"shuffled, per second, window 2 - 5",0.037428,0.024703,0.050153
+"trained, whole window 2 - 5",0.416842,0.143682,0.690001
+"shuffled, per second, window 2 - 6",0.039972,0.028428,0.051516
+"trained, whole window 2 - 6",-0.129734,-0.302507,0.043039
+"excess of trained over shuffled, per second, window 2 - 3",0.005536,-0.003670,0.014742
+"ND, per second, window 2 - 3",-0.001106,-0.002949,0.000736
+"new cells - new films, main",0.093020,0.000786,0.185255
+"new cells - new films, repeat 1",0.108507,-0.025558,0.242572
+"new cells - new films, repeat 2",0.102902,0.004331,0.201473
+"new cells - new films, repeat 3",0.067652,0.012881,0.122422
+"new cells - new films, days of the selection set",0.082081,-0.066721,0.230882
+"new cells - new films, days outside the selection set",0.112699,-0.051285,0.276683
+"new cells - new films, stored channel order",0.081489,0.015737,0.147241
+"new cells - new films, without films with a changed order",0.099625,-0.029866,0.229116

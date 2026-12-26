@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+/data/
+/run*/
+*.npz
+*.pt
+/analysis/network/meta.csv
+/analysis/network/second_program/tmp/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
